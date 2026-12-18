@@ -6,7 +6,7 @@
 ## 설치
 
 ```bash
-cp -r career-resume ~/.claude/skills/
+git clone https://github.com/workdd/career-resume-skill ~/.claude/skills/career-resume
 mkdir -p ~/career/resume ~/career/projects ~/career/out
 cp ~/.claude/skills/career-resume/examples/resume.example.json ~/career/resume/resume.json
 ```
