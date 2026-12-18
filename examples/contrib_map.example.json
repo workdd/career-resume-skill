@@ -1,0 +1,9 @@
+{
+  "identities": {"self": ["you@example.com"], "shared_default": []},
+  "projects": [
+    {"key": "search", "title": "검색 응답 속도 개선", "in_resume": true,
+     "period": ["2025-03-01", "2025-09-30"],
+     "repos": [{"path": "work/search-service", "since": "2025-03-01"}],
+     "doc_keywords": ["검색", "Search"]}
+  ]
+}

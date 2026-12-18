@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-01-01",
+  "banned": ["·"],
+  "profile": {"name": "홍길동", "title": "ML 엔지니어", "headline": "검색 품질과 응답 속도를 **수치로** 개선해 온 엔지니어",
+              "contacts": [{"label": "Email", "value": "you@example.com", "href": "mailto:you@example.com"},
+                           {"label": "GitHub", "value": "github.com/you", "href": "https://github.com/you"}]},
+  "summary": ["검색 파이프라인 설계와 운영", "LLM 서비스 응답 속도 개선", "사내 문서화 주도"],
+  "highlights": [{"value": "48% 단축", "label": "응답 속도", "detail": "p50 기준"}],
+  "skills": [{"group": "언어", "items": ["Python", "SQL"]}, {"group": "인프라", "items": ["Docker", "PostgreSQL"]}],
+  "company": {"name": "회사 이름", "team": "팀 이름", "role": "직무", "period": "2023.01 ~ 현재"},
+  "projects": [
+    {"title": "검색 응답 속도 개선", "period": "2025.03 ~ 2025.09", "summary": "사내 LLM 서비스 검색 단계 최적화",
+     "role": "5인 팀에서 검색 단계 설계와 구현 담당",
+     "bullets": [{"text": "인덱스 구조를 바꿔 응답 시간 **22.1초 → 11.5초(48% 단축)**"},
+                 {"text": "회귀 테스트 **120건** 추가", "team": true}],
+     "tech": ["Python", "PostgreSQL"]}
+  ],
+  "deep_dives": [
+    {"title": "검색 응답 속도 개선", "period": "2025", "tag": "본인 주도",
+     "problem": ["검색 단계가 전체 응답 시간의 절반을 차지"], "approach": ["병목 측정", "인덱스 재설계"],
+     "metrics": [{"label": "응답 시간 p50", "before": 22.1, "after": 11.5, "before_label": "22.1초", "after_label": "11.5초"}],
+     "note": "정확도는 따로 측정하지 않음"}
+  ],
+  "talks": [], "docs": [], "team_contrib": [],
+  "patents": [], "opensource": [], "side": [], "publications": [], "education": []
+}
